@@ -1,0 +1,23 @@
+{
+  "name": "linbiao-operational-command",
+  "version": "1.0.0",
+  "description": "Operational command excellence — high-stakes decisions under uncertainty through first-hand intelligence, exhaustive war-gaming, decisive action at 70-80% certainty, and organizational execution via team alignment and culture forging.",
+  "author": "1998x-stack",
+  "license": "MIT",
+  "main": "CLAUDE.md",
+  "keywords": [
+    "decision-making",
+    "operational-command",
+    "leadership",
+    "strategy",
+    "execution",
+    "team-alignment",
+    "crisis-preparation",
+    "military-strategy"
+  ],
+  "repository": "https://github.com/1998x-stack/linbiao-operational-command",
+  "claude": {
+    "skills": ["skills/linbiao-operational-command/SKILL.md"],
+    "rules": [".cursor/rules/linbiao-operational-command.mdc"]
+  }
+}
